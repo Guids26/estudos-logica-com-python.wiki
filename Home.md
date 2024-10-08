@@ -1,1 +1,1 @@
-Welcome to the estudos-logica-com-python wiki!
+Este repositório é uma coletânea de estudos sobre lógica de programação utilizando a linguagem Python. Aqui, você encontrará exemplos e explicações sobre conceitos fundamentais, controle de fluxo, estruturas de dados, funções e muito mais. O objetivo é facilitar o aprendizado de programação, abordando tanto conceitos teóricos quanto práticos.
